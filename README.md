@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Computer+Science+Engineering+Student;Full+Stack+Developer;MERN+Stack+Developer;Spring+Boot+Developer;350%2B+LeetCode+Problems+Solved;Global+Rank+400+SkillRack;Always+Learning+New+Technologies" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muthukumar9360&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
 ---
 
 ## 🚀 About Me
@@ -157,18 +153,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=muthukumar9360&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthukumar9360&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
@@ -182,14 +166,6 @@
 <p align="center">
 <img src="https://leetcard.jacoblin.cool/Muthukumar01072005?theme=dark&font=Karma" />
 </p>
-
----
-
-## 🐍 Contribution Snake
-
-```markdown
-![Snake animation](https://github.com/muthukumar9360/muthukumar9360/blob/output/github-contribution-grid-snake.svg)
-```
 
 ---
 
