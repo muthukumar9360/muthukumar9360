@@ -185,7 +185,7 @@
 
 📱 Phone: +91 9360493470
 
-🌐 Portfolio: https://muthuramalingam-portfolio.netlify.app/
+🌐 Portfolio: https://muthuramalingam.netlify.app/
 
 💼 LinkedIn: https://www.linkedin.com/in/muthuramalingam-a-908425283/
 
